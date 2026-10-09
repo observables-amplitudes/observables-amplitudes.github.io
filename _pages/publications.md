@@ -11,6 +11,8 @@ layout: single
 
 Publications supported by the grant
 
++ [The three- and four-loop equal-mass sunset integrals and local Calabi--Yau fourfolds and fivefolds](https://arxiv.org/abs/2610.10821) by Hartmut Maennel and **Pierre Vanhove**
++ [Equal-mass sunset integrals and genus-zero local Gromov--Witten theory of Calabi--Yau n-folds](https://arxiv.org/abs/2610.10828) by Hartmut Maennel and **Pierre Vanhove**
 + [Bootstrapping two-loop six-gluon amplitudes in QCD](https://arxiv.org/abs/2606.27801) by Sérgio Carrôlo, **Dmitry Chicherin**, Johannes M. Henn, Qinglin Yang, and Yang Zhang
 + [Null limit of large-charge correlators in planar $\mathcal N=4$ Super-Yang-Mills theory](https://arxiv.org/abs/2606.24018) by Benjamin Basso, Thiago Fleury, Erkan Kaluç and **Didina Serban**
 + [Strong-coupling results in (non-)conformal $\mathcal N=2$ theories with fundamental flavors](https://arxiv.org/abs/2605.16521) by M. Billo, A. Lerda and **Alessandro Testa**

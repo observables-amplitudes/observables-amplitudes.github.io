@@ -11,6 +11,7 @@ layout: single
 
 Publications supported by the grant
 
++ [Horizon exchange and the universal all-spin response of Kerr](https://arxiv.org/abs/2611.05054) by **Pierre Vanhove**
 + [The three- and four-loop equal-mass sunset integrals and local Calabi--Yau fourfolds and fivefolds](https://arxiv.org/abs/2610.10821) by Hartmut Maennel and **Pierre Vanhove**
 + [Equal-mass sunset integrals and genus-zero local Gromov--Witten theory of Calabi--Yau n-folds](https://arxiv.org/abs/2610.10828) by Hartmut Maennel and **Pierre Vanhove**
 + [Bootstrapping two-loop six-gluon amplitudes in QCD](https://arxiv.org/abs/2606.27801) by Sérgio Carrôlo, **Dmitry Chicherin**, Johannes M. Henn, Qinglin Yang, and Yang Zhang

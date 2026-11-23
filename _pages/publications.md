@@ -11,6 +11,7 @@ layout: single
 
 Publications supported by the grant
 
++ [The Kerr Metric in Canonical Harmonic Coordinates to All Orders](https://arxiv.org/abs/2611.27573) by Amina Sadu and **Pierre Vanhove**
 + [Horizon exchange and the universal all-spin response of Kerr](https://arxiv.org/abs/2611.05054) by **Pierre Vanhove**
 + [The three- and four-loop equal-mass sunset integrals and local Calabi--Yau fourfolds and fivefolds](https://arxiv.org/abs/2610.10821) by Hartmut Maennel and **Pierre Vanhove**
 + [Equal-mass sunset integrals and genus-zero local Gromov--Witten theory of Calabi--Yau n-folds](https://arxiv.org/abs/2610.10828) by Hartmut Maennel and **Pierre Vanhove**
@@ -27,10 +28,10 @@ Publications supported by the grant
 + [Energy correlators in four-dimensional gravity](https://arxiv.org/abs/2512.23791) by **Dmitry Chicherin**, **Gregory P. Korchemsky**, Emery Sokatchev and Alexander Zhiboedov
 + [Next-to-next-to-next-to-leading order pion contributions to hadronic vacuum polarisation](https://pos.sissa.it/485/327/) by Laurent Lellouch, Alessandro Lupo, Mattias Sjö, Kálmán Szabo and **Pierre Vanhove**
 + [Fano and Reflexive Polytopes from Feynman Integrals](https://arxiv.org/abs/2512.10518) by Leonardo de La Cruz, Pavel P. Novichkov and **P. Vanhove**
-+ [Bootstrapping Six-Gluon QCD Amplitudes](https://arxiv.org/abs/2510.20565) by Sérgio Carrôlo, <b>Dmitry Chicherin</b>, Johannes Henn, Qinglin Yang, Yang Zhang.
++ [Bootstrapping Six-Gluon QCD Amplitudes](https://arxiv.org/abs/2510.20565) by Sérgio Carrôlo, **Dmitry Chicherin**, Johannes Henn, Qinglin Yang, Yang Zhang.
 + [Hadronic vacuum polarization to three loops in chiral perturbation theory](https://arxiv.org/abs/2510.12885) by Laurent Lellouch, Alessandro Lupo, Mattias Sjö, Kálmán Szabo, **Pierre Vanhove**
-+ [Geometric Landau Analysis and Symbol Bootstrap](https://arxiv.org/abs/2508.05443), <b>Dmitry Chicherin</b>, Johannes Henn, Elia Mazzucchelli, Jaroslav Trnka, Qinglin Yang, Shun-Qing Zhang.
-+ [Hexagonal Wilson loop with Lagrangian insertion at two loops in N=4 super Yang-Mills theory](https://arxiv.org/abs/2505.01245), Sérgio Carrôlo, <b>Dmitry Chicherin</b>, Johannes Henn, Qinglin Yang, Yang Zhang. JHEP 07 (2025) 214. 2505.01245 [hep-th]
++ [Geometric Landau Analysis and Symbol Bootstrap](https://arxiv.org/abs/2508.05443), **Dmitry Chicherin**, Johannes Henn, Elia Mazzucchelli, Jaroslav Trnka, Qinglin Yang, Shun-Qing Zhang.
++ [Hexagonal Wilson loop with Lagrangian insertion at two loops in N=4 super Yang-Mills theory](https://arxiv.org/abs/2505.01245), Sérgio Carrôlo, **Dmitry Chicherin**, Johannes Henn, Qinglin Yang, Yang Zhang. JHEP 07 (2025) 214. 2505.01245 [hep-th]
 + [Exact Three-Point Functions in $N=2$ Superconformal Field Theories: Integrability vs. Localization](https://arxiv.org/abs/2503.07295) by Gwenaël Ferrando, Shota Komatsu, Gabriel Lefundes and **Didina Serban**
 + [Correlation functions in four-dimensional superconformal long circular quivers](https://arxiv.org/abs/2501.17223) by **Gregory P. Korchemsky** and  Alessandro Testa
 + [HEFT Numerators from Kinematic Algebra](https://arxiv.org/abs/2501.14523) by Chih-Hao Fu, **Pierre Vanhove** and Yihong Wang

@@ -13,6 +13,7 @@ Publications supported by the grant
 
 + ["La physique au service des mathématiques" (1932) de Pavel Florensky : présentation et traduction](https://hal.science/view/index/docid/5893672) by **Pierre Vanhove**
 + [From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity](https://arxiv.org/abs/2612.06116) by **Pierre Vanhove**
++ [Localization identities for spectral determinants: two-dimensional QCD and Ising field theory](https://arxiv.org/abs/2611.21724) by Bercel Boldis, Nikolay Gromov, **Gregory P. Korchemsky** and **Alessandro Testa**
 + [The Kerr Metric in Canonical Harmonic Coordinates to All Orders](https://arxiv.org/abs/2611.27573) by Amina Sadu and **Pierre Vanhove**
 + [Horizon exchange and the universal all-spin response of Kerr](https://arxiv.org/abs/2611.05054) by **Pierre Vanhove**
 + [The three- and four-loop equal-mass sunset integrals and local Calabi--Yau fourfolds and fivefolds](https://arxiv.org/abs/2610.10821) by Hartmut Maennel and **Pierre Vanhove**
